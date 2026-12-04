@@ -1,0 +1,15 @@
+{
+  "name": "APK-Studio-REA-Gateway-v1.0",
+  "type": "node",
+  "sizeBytes": 10306,
+  "fileCount": 8,
+  "languages": ["JavaScript"],
+  "buildFiles": ["Dockerfile", "package.json"],
+  "buildSystem": "Node.js / npm",
+  "buildReason": "تم العثور على package.json وnpm",
+  "preflightChecks": ["التحقق من نوع المشروع وملفات التعريف", "التحقق من package.json وpackageManager وengines.node", "اختيار npm أو pnpm أو Yarn أو Bun من ملف القفل", "تثبيت الاعتماديات بطريقة lockfile آمنة", "تشغيل build ثم test عند وجودهما", "استبعاد أسماء ملفات الاعتماد المعروفة قبل الرفع"],
+  "sourceFiles": 2,
+  "testFiles": 1,
+  "intelligenceScore": 80,
+  "buildCommand": "npm install && npm run build --if-present"
+}
